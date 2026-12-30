@@ -7,8 +7,7 @@
 # Write your kaggle.json directly
 import json
 kaggle_json = {
-    "username":"manojgkaggle8105",
-    "key":"33f139468ee69cac9138c0bfe40067f6"
+    // enter the kaggle api key
 }
 with open('/root/.kaggle/kaggle.json', 'w') as f:
     json.dump(kaggle_json, f)
